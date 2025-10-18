@@ -1,0 +1,11 @@
+.tipb-container {
+    width: 60vw;
+    margin: 40px auto;
+    display: flex;
+    justify-content: space-between;
+
+}
+
+#myInput {
+    margin-top: 20px;
+}
